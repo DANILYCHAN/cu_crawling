@@ -1,0 +1,9 @@
+```
+merchant_name - //h1/text()
+mcc - //section[@id='description']//p/a/text()
+address - //div//p[contains(., 'Адрес')]/text()
+geo_coordinates - //div//p[contains(., 'Гео')]/text()
+org_name - //p/a[contains(@href,'brand')]/text()
+
+org_description - //div[contains(@class, 'description_brand')]//text()
+```
