@@ -826,7 +826,7 @@ dependencies = [
 
 [package.metadata]
 requires-dist = [
-    { name = "fastapi", extras = ["standard"], specifier = ">=0.124.4" },
+    { name = "fastapi", extras = ["standard", "standart"], specifier = ">=0.124.4" },
     { name = "pymongo", specifier = ">=4.15.5" },
     { name = "ruff", specifier = ">=0.14.9" },
     { name = "scrapy", specifier = ">=2.13.4" },

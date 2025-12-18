@@ -5,7 +5,7 @@ description = "Add your description here"
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
-    "fastapi[standard]>=0.124.4",
+    "fastapi[standard,standart]>=0.124.4",
     "pymongo>=4.15.5",
     "ruff>=0.14.9",
     "scrapy>=2.13.4",

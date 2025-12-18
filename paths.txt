@@ -7,3 +7,9 @@ org_name - //p/a[contains(@href,'brand')]/text()
 
 org_description - //div[contains(@class, 'description_brand')]//text()
 ```
+
+```
+title - //h1/text()
+isbn - 
+author - //ul[@class="product-authors"]//li/a/text()
+```
